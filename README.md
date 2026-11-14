@@ -63,8 +63,8 @@ Investigated a real malware PCAP (Word document infection from Malware-Traffic-A
 
 ## 📜 Certifications
 
-- **CompTIA Security+** — In Progress (Target: [Month Year])
-- **Microsoft SC-200: Security Operations Analyst** — In Progress (Target: [Month Year])
+- **CompTIA Security+** — In Progress 
+- **Microsoft SC-200: Security Operations Analyst** — In Progress 
 
 ---
 
