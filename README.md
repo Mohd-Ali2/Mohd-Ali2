@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-BCA graduate (degree pending, expected [Month Year]) focused on blue team security operations. I build home labs to practice the actual L1 workflow: **generate an alert, investigate it, document it, and explain the decision.**
+BCA graduate focused on blue team security operations. I build home labs to practice the actual L1 workflow: **generate an alert, investigate it, document it, and explain the decision.**
 
 My current work is centered on Splunk-based detection engineering, phishing triage, and network traffic analysis. I am not claiming production SOC experience — I am building the closest thing to it that I can do on my own hardware, and writing it all up publicly so you can judge the work directly.
 
