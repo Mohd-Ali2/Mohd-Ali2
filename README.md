@@ -2,7 +2,7 @@
 
 **Entry-Level SOC Analyst (L1) | Blue Team | Security Operations**
 
-Mumbai, India
+Hyderabad, India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohdali07/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohd.ali77f@gmail.com)
