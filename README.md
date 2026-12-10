@@ -118,4 +118,4 @@ I use these platforms to work through practical scenarios and strengthen my inve
 
 Currently seeking **entry-level SOC Analyst (L1), MDR Analyst, and Security Operations Trainee** opportunities.
 
-Based in Mumbai, India. Open to opportunities in Mumbai, Pune, Hyderabad, Chennai, and Delhi NCR, with relocation flexibility.
+Based in Hyderabad, India. Open to opportunities in Mumbai, Pune, Hyderabad, Chennai, and Delhi NCR, with relocation flexibility.
