@@ -13,11 +13,7 @@ Hyderabad, India
 
 ## About
 
-I am focused on blue-team security operations, with a particular interest in SIEM investigations, endpoint activity, phishing analysis, and network traffic analysis.
-
-Most of my practical work takes place in self-built lab environments and hands-on investigation exercises. I use these to practise the work expected of an entry-level SOC analyst: reviewing alerts, examining relevant evidence, validating suspicious activity, reaching a defensible conclusion, and documenting appropriate response actions.
-
-The projects below are self-directed lab work and training investigations, not production SOC experience. I have included the investigation process and supporting evidence in each repository so the work can be reviewed directly.
+Computer Application graduate interested in blue team operations and digital forensics. Gained hands-on experience through CyberDefenders labs across malware analysis, endpoint forensics, network analysis, and threat intelligence; completed the TryHackMe SOC L1 path and 260+ labs. Built personal projects in SIEM home lab, network traffic analysis, and phishing email analysis. Core skills: log analysis, log correlation, alert triage, report writing, documentation, Wireshark, Volatility, and scripting in Bash and Python. Seeking an entry-level blue team role.
 
 ## Selected Projects
 
