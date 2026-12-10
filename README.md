@@ -2,7 +2,12 @@
 
 **Entry-Level SOC Analyst (L1) | Blue Team | Security Operations**
 
-Mumbai, India · [LinkedIn](https://www.linkedin.com/in/mohdali07/) · [Email](mailto:mohd.ali77f@gmail.com) · [TryHackMe](https://tryhackme.com/p/chan4o) · [GitHub](https://github.com/Mohd-Ali2)
+Mumbai, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohdali07/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohd.ali77f@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mohd-Ali2)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/chan4o)
 
 ---
 
@@ -28,7 +33,12 @@ Used the environment to simulate and investigate seven security scenarios, inclu
 - Produced seven incident reports covering findings, evidence, response actions, and conclusions.
 - Built a Splunk dashboard to provide visibility into the lab activity.
 
-`Splunk Enterprise` · `SPL` · `Sysmon` · `Windows Event Logs` · `Linux Authentication Logs` · `MITRE ATT&CK`
+**Technologies:**
+
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-003B5C?style=flat-square&logo=mitre&logoColor=white)
 
 ### [Phishing Email Investigation](https://github.com/Mohd-Ali2/phishing-email-investigation)
 
@@ -38,7 +48,10 @@ The analysis covered email headers, SPF/DKIM/DMARC results, sender and domain in
 
 The investigation includes a verdict for each sample and practical response recommendations, including blocking guidance and follow-up checks in proxy logs to identify other potentially affected recipients.
 
-`Email Header Analysis` · `SPF/DKIM/DMARC` · `VirusTotal` · `URLScan` · `IOC Extraction`
+**Technologies:**
+
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white)
+![Email](https://img.shields.io/badge/Email%20Security-555555?style=flat-square&logo=minutemailer&logoColor=white)
 
 ### [Wireshark Network Traffic Investigation](https://github.com/Mohd-Ali2/wireshark-network-traffic-investigation)
 
@@ -46,28 +59,46 @@ Analysed a malware-related PCAP from Malware-Traffic-Analysis.net involving a Wo
 
 Used DHCP and Kerberos traffic to establish host context, then examined DNS and HTTP activity to understand suspicious outbound communication. Extracted relevant indicators, reconstructed the activity timeline, and documented the findings in an incident report.
 
-`Wireshark` · `PCAP Analysis` · `DNS` · `HTTP` · `Kerberos` · `DHCP` · `Network Forensics`
+**Technologies:**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Network Analysis](https://img.shields.io/badge/Network%20Forensics-444444?style=flat-square)
 
 ---
 
 ## Technical Focus
 
 **Security Monitoring & Detection**
+
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
+![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=flat-square&logo=windows&logoColor=white)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-003B5C?style=flat-square&logo=mitre&logoColor=white)
+
 - Splunk Enterprise and Search Processing Language (SPL)
 - Windows Event Logs and Sysmon
 - MITRE ATT&CK mapping
 - Alert investigation and evidence validation
 
 **Network & Email Investigation**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white)
+
 - Wireshark and PCAP analysis
 - DNS and HTTP traffic analysis
 - Email header and authentication analysis
 - IOC extraction and enrichment
 
 **Systems & Scripting**
-- Windows and Linux
-- Kali Linux
-- Python, PowerShell, and Bash
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+- Windows and Linux administration basics
+- Python, PowerShell, and Bash scripting
 
 ## Certifications
 
@@ -82,15 +113,6 @@ Used DHCP and Kerberos traffic to establish host context, then examined DNS and 
 I use these platforms to work through practical scenarios and strengthen my investigation skills beyond the projects documented here.
 
 ---
-
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohd-ali2&label=Profile%20views&color=0e75b6&style=flat" alt="mohd-ali2" /> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
 
 ## Opportunities
 
